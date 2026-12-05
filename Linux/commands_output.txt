@@ -1,0 +1,141 @@
+total 37456
+-rw-r--r-- 1 NIKHIL PATHAK 197121     6579 Jun 22 18:34 -1.14-windows.xml
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Dec  2 13:45 ./
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Jun 27  2025 ../
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Jun  6 22:49 .MemuHyperv/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Dec  9  2025 .android/
+-rw-r--r-- 1 NIKHIL PATHAK 197121     8348 Dec  5 12:56 .bash_history
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Nov 24 10:28 .codex/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Dec  5 13:15 .copilot/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Nov 18 19:26 .cursor/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Nov 19 19:35 .gemini/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Dec  1 18:00 .git/
+-rw-r--r-- 1 NIKHIL PATHAK 197121      116 Nov 14 15:59 .gitconfig
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Sep  7 11:43 .idlerc/
+-rw-r--r-- 1 NIKHIL PATHAK 197121       26 Dec  2 13:45 .lesshst
+-rw-r--r-- 1 NIKHIL PATHAK 197121      119 Nov 24 18:48 .python_history
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Aug 31 22:01 .vscode/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Aug 31 18:09 .vscode-shared/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Jun 27  2025 AppData/
+lrwxrwxrwx 1 NIKHIL PATHAK 197121       38 Jun 27  2025 Application Data -> /c/Users/NIKHIL PATHAK/AppData/Roaming/
+-rw-r--r-- 1 NIKHIL PATHAK 197121       68 Nov 17 18:42 CHANGELOG.md
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Jun 27  2025 Contacts/
+-rwxr-xr-x 1 NIKHIL PATHAK 197121      104 Jul  3 11:09 Control Panel - Shortcut.lnk*
+lrwxrwxrwx 1 NIKHIL PATHAK 197121       66 Jun 27  2025 Cookies -> /c/Users/NIKHIL PATHAK/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Dec  5 12:57 Desktop/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Dec  5 13:07 Documents/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Dec  5 11:50 Downloads/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Jun 27  2025 Favorites/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Jun 27  2025 Links/
+lrwxrwxrwx 1 NIKHIL PATHAK 197121       36 Jun 27  2025 Local Settings -> /c/Users/NIKHIL PATHAK/AppData/Local/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Dec  9  2025 Music/
+lrwxrwxrwx 1 NIKHIL PATHAK 197121       32 Jun 27  2025 My Documents -> /c/Users/NIKHIL PATHAK/Documents/
+-rw-r--r-- 1 NIKHIL PATHAK 197121 27262976 Dec  4 04:10 NTUSER.DAT
+-rw-r--r-- 1 NIKHIL PATHAK 197121    73728 Jul  2 19:28 NTUSER.DAT{f71193b9-5368-11f0-94c2-c7be48f7c7db}.TM.blf
+-rw-r--r-- 1 NIKHIL PATHAK 197121     4096 Dec  4 04:10 NTUSER.DAT{f71193b9-5368-11f0-94c2-c7be48f7c7db}.TM.blf.cnpf
+-rw-r--r-- 1 NIKHIL PATHAK 197121   561152 Jul  2 19:28 NTUSER.DAT{f71193b9-5368-11f0-94c2-c7be48f7c7db}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 NIKHIL PATHAK 197121     4096 Dec  4 04:10 NTUSER.DAT{f71193b9-5368-11f0-94c2-c7be48f7c7db}.TMContainer00000000000000000001.regtrans-ms.cnpf
+-rw-r--r-- 1 NIKHIL PATHAK 197121   561152 Jul  2 19:28 NTUSER.DAT{f71193b9-5368-11f0-94c2-c7be48f7c7db}.TMContainer00000000000000000002.regtrans-ms
+-rw-r--r-- 1 NIKHIL PATHAK 197121     4096 Dec  4 04:10 NTUSER.DAT{f71193b9-5368-11f0-94c2-c7be48f7c7db}.TMContainer00000000000000000002.regtrans-ms.cnpf
+lrwxrwxrwx 1 NIKHIL PATHAK 197121       74 Jun 27  2025 NetHood -> /c/Users/NIKHIL PATHAK/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Jun 10  2025 OneDrive/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Nov 25 00:13 Pictures/
+lrwxrwxrwx 1 NIKHIL PATHAK 197121       74 Jun 27  2025 PrintHood -> /c/Users/NIKHIL PATHAK/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+-rw-r--r-- 1 NIKHIL PATHAK 197121       49 Nov 14 15:16 README.md
+lrwxrwxrwx 1 NIKHIL PATHAK 197121       63 Jun 27  2025 Recent -> /c/Users/NIKHIL PATHAK/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Jun 27  2025 Saved Games/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Jun 27  2025 Searches/
+lrwxrwxrwx 1 NIKHIL PATHAK 197121       63 Jun 27  2025 SendTo -> /c/Users/NIKHIL PATHAK/AppData/Roaming/Microsoft/Windows/SendTo/
+lrwxrwxrwx 1 NIKHIL PATHAK 197121       67 Jun 27  2025 Start Menu -> /c/Users/NIKHIL PATHAK/AppData/Roaming/Microsoft/Windows/Start Menu/
+lrwxrwxrwx 1 NIKHIL PATHAK 197121       66 Jun 27  2025 Templates -> /c/Users/NIKHIL PATHAK/AppData/Roaming/Microsoft/Windows/Templates/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Dec  2 20:31 Videos/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Aug 10  2025 ansel/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Nov 14 15:59 cse103_lab/
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Dec  1 17:35 developer-portfolio/
+-rwxr-xr-x 1 NIKHIL PATHAK 197121  1035264 Nov 22 15:27 jq.exe*
+-rw-r--r-- 1 NIKHIL PATHAK 197121       38 Nov 14 15:14 main.py
+-rw-r--r-- 1 NIKHIL PATHAK 197121  6914048 Jun 27  2025 ntuser.dat.LOG1
+-rw-r--r-- 1 NIKHIL PATHAK 197121  1703936 Jun 27  2025 ntuser.dat.LOG2
+-rw-r--r-- 1 NIKHIL PATHAK 197121       20 Jun 27  2025 ntuser.ini
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Sep 10 17:00 python codes/
+-rw-r--r-- 1 NIKHIL PATHAK 197121     5645 Nov 22 15:33 users.json
+drwxr-xr-x 1 NIKHIL PATHAK 197121        0 Nov  8 13:42 web_dev assignment-3/
+================ PROCESS =================
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      277     276     277      38544  pty0      197609 12:56:36 /usr/bin/bash
+      276       1     276      39588  ?         197609 12:56:36 /usr/bin/mintty
+      522     277     522      16520  pty0      197609 13:17:50 /usr/bin/ps
+================ DISK =================
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  204G  163G   41G  81% /
+D:                    123G   22G  101G  18% /d
+E:                    123G  146M  122G   1% /e
+================ SYSTEM INFO =================
+
+Host Name:                     LAPTOP-PF0UV7MK
+OS Name:                       Microsoft Windows 11 Home Single Language
+OS Version:                    10.0.26300 N/A Build 26300
+OS Manufacturer:               Microsoft Corporation
+OS Configuration:              Standalone Workstation
+OS Build Type:                 Multiprocessor Free
+Registered Owner:              NIKHIL PATHAK
+Registered Organization:       N/A
+Product ID:                    00342-42693-30221-AAOEM
+Original Install Date:         27-06-2025, 20:45:29
+System Boot Time:              30-11-2026, 17:35:32
+System Manufacturer:           ASUSTeK COMPUTER INC.
+System Model:                  ASUS TUF Gaming A15 FA506NFR_FA566NFR
+System Type:                   x64-based PC
+Processor(s):                  1 Processor(s) Installed.
+                               [01]: AMD64 Family 25 Model 68 Stepping 1 AuthenticAMD ~3100 Mhz
+BIOS Version:                  American Megatrends International, LLC. FA506NFR.304, 08-01-2025
+Windows Directory:             C:\WINDOWS
+System Directory:              C:\WINDOWS\system32
+Boot Device:                   \Device\HarddiskVolume1
+System Locale:                 en-us;English (United States)
+Input Locale:                  00004009
+Time Zone:                     (UTC+05:30) Chennai, Kolkata, Mumbai, New Delhi
+Total Physical Memory:         16,203 MB
+Available Physical Memory:     5,568 MB
+Virtual Memory: Max Size:      21,704 MB
+Virtual Memory: Available:     2,101 MB
+Virtual Memory: In Use:        19,603 MB
+Page File Location(s):         C:\pagefile.sys
+Domain:                        WORKGROUP
+Logon Server:                  \\LAPTOP-PF0UV7MK
+Hotfix(s):                     5 Hotfix(s) Installed.
+                               [01]: KB5137006
+                               [02]: KB5054156
+                               [03]: KB5121794
+                               [04]: KB5132057
+                               [05]: KB5132056
+Network Card(s):               3 NIC(s) Installed.
+                               [01]: Realtek PCIe GbE Family Controller
+                                     Connection Name: Ethernet
+                                     Status:          Media disconnected
+                               [02]: Realtek 8852BE Wireless LAN WiFi 6 PCI-E NIC
+                                     Connection Name: Wi-Fi
+                                     DHCP Enabled:    Yes
+                                     DHCP Server:     192.168.1.254
+                                     IP address(es)
+                                     [01]: 192.168.1.103
+                                     [02]: fe80::4630:c07f:27e1:d851
+                               [03]: Bluetooth Device (Personal Area Network)
+                                     Connection Name: Bluetooth Network Connection
+                                     Status:          Media disconnected
+Virtualization-based security: Status: Running
+                               Required Security Properties:
+                               Available Security Properties:
+                                     Base Virtualization Support
+                                     Secure Boot
+                                     DMA Protection
+                                     UEFI Code Readonly
+                                     Mode Based Execution Control
+                               Services Configured:
+                                     Hypervisor enforced Code Integrity
+                               Services Running:
+                                     Hypervisor enforced Code Integrity
+                               App Control for Business policy: Enforced
+                               App Control for Business user mode policy: Off
+                               Security Features Enabled:
+Hyper-V Requirements:          A hypervisor has been detected. Features required for Hyper-V will not be displayed.
